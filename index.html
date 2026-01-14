@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parallax Website</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="font-sans scroll-smooth">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 w-full z-50 bg-black/50 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-white text-xl font-bold">Parallax</h1>
+
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex space-x-8 text-white font-medium">
+        <li><a href="#home" class="hover:text-gray-300">Home</a></li>
+        <li><a href="#about" class="hover:text-gray-300">About</a></li>
+        <li><a href="#features" class="hover:text-gray-300">Features</a></li>
+        <li><a href="#contact" class="hover:text-gray-300">Contact</a></li>
+      </ul>
+
+      <!-- Mobile Menu Button -->
+      <button id="menuBtn" class="md:hidden text-white text-2xl">☰</button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-black/80 text-white text-center">
+      <a href="#home" class="block py-3 border-b border-gray-700">Home</a>
+      <a href="#about" class="block py-3 border-b border-gray-700">About</a>
+      <a href="#features" class="block py-3 border-b border-gray-700">Features</a>
+      <a href="#contact" class="block py-3">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Section 1 -->
+  <section id="home"
+    class="h-screen bg-scroll md:bg-fixed bg-center bg-cover flex items-center justify-center"
+    style="background-image: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470');"
+  >
+    <h1 class="text-white text-5xl md:text-7xl font-bold bg-black/50 px-6 py-4 rounded">
+      Parallax Website
+    </h1>
+  </section>
+
+  <!-- Content Section -->
+  <section id="about" class="py-20 px-6 md:px-20 bg-white text-center">
+    <h2 class="text-3xl font-bold mb-6">About Parallax</h2>
+    <p class="text-gray-600 max-w-3xl mx-auto">
+      Parallax scrolling is a web design technique where background images
+      move slower than foreground content, creating a depth effect.
+    </p>
+  </section>
+
+  <!-- Section 2 -->
+  <section id="features"
+    class="h-screen bg-scroll md:bg-fixed bg-center bg-cover flex items-center justify-center"
+    style="background-image: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee');"
+  >
+    <h1 class="text-white text-4xl md:text-6xl font-bold bg-black/50 px-6 py-4 rounded">
+      Smooth Scrolling
+    </h1>
+  </section>
+
+  <!-- Content Section -->
+  <section class="py-20 px-6 md:px-20 bg-gray-100 text-center">
+    <h2 class="text-3xl font-bold mb-6">Why Use It?</h2>
+    <p class="text-gray-700 max-w-3xl mx-auto">
+      Parallax websites look modern, engaging, and visually attractive.
+      They are commonly used in landing pages and portfolios.
+    </p>
+  </section>
+
+  <!-- Section 3 -->
+  <section id="contact"
+    class="h-screen bg-scroll md:bg-fixed bg-center bg-cover flex items-center justify-center"
+    style="background-image: url('https://images.unsplash.com/photo-1491553895911-0055eca6402d');"
+  >
+    <h1 class="text-white text-4xl md:text-6xl font-bold bg-black/50 px-6 py-4 rounded">
+      Tailwind CSS
+    </h1>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-6 bg-black text-white text-center">
+    © 2026 Parallax Website
+  </footer>
+
+  <!-- Mobile Menu Script -->
+  
+</body>
+</html>
